@@ -31,3 +31,4 @@ Check the pearl type and size in millimeters, necklace length, metal marking, cl
 Wholesale & private label inquiries welcome. For minimum order quantities and lead times, please contact [studio@askonex.com](mailto:studio@askonex.com) or visit [b2b.askonex.com](https://b2b.askonex.com?utm_source=github&utm_medium=readme&utm_campaign=baroque-pearl-guide) — terms are confirmed individually rather than listed here.
 
 See examples at [ASKONEX](https://askonex.com?utm_source=github&utm_medium=readme&utm_campaign=baroque-pearl-guide).
+See also: [Real vs Imitation Pearls — Buyer Checklist](real-vs-imitation-pearls.md)
